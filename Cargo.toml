@@ -1,0 +1,11 @@
+[package]
+name = "sallary"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+burn = { version = "~0.18", features = ["train"] }
+burn-ndarray = "~0.18"
+burn-autodiff = "~0.18"
+rand = "0.9"
+serde="~1.0"
